@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1768440784777,
+      "tag": "0000_fast_johnny_blaze",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1768440937987,
+      "tag": "0001_married_snowbird",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1768860891128,
+      "tag": "0002_dear_stone_men",
+      "breakpoints": true
+    }
+  ]
+}
